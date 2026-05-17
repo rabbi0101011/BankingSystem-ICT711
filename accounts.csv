@@ -1,0 +1,14 @@
+# Banking Management System — accounts.csv
+# Format: TYPE,id,name,email,phone,balance,[extra fields]
+SAVINGS,ACC001,Alice Johnson,alice.johnson@bank.com,0411111111,5309.239880528328,0.05
+SAVINGS,ACC002,Bob Smith,bob.smith@bank.com,042222266666,8935827.641688889,0.04
+CHECKING,ACC003,Carol White,carol.white@bank.com,0433333333,1150.0,10.0,35.0
+CHECKING,ACC004,David Brown,david.brown@bank.com,0444444444,250.0,10.0,35.0
+LOAN,ACC006,Frank Lee,frank.lee@bank.com,0466666666,26205.446595478028,0.09,true
+SAVINGS,ACC007,Grace Kim,grace.kim@bank.com,0477777777,3464.994089698088,0.045
+CHECKING,ACC008,Henry Nguyen,henry.nguyen@bank.com,0488888888,2040.0,12.0,35.0
+SAVINGS,ACC009,Isabelle Chen,isabelle.chen@bank.com,0499999999,15315.115039985561,0.05
+LOAN,ACC010,James Wilson,james.wilson@bank.com,0411112222,8750.825949151982,0.07,false
+SAVINGS,ACC011,Member One,member.one@student.koi.edu.au,0412121212,4084.0306773294833,0.05
+CHECKING,ACC012,Member Two,member.two@student.koi.edu.au,0413131313,900.0,10.0,35.0
+SAVINGS,ACC013,Rabbi,rabbi1@gmail.ccom,48011223333,20000.0,5.0
